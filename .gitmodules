@@ -1,0 +1,3 @@
+[submodule "xv6"]
+	path = xv6
+	url = https://github.com/kainatkhan2491-spec/Operating-System-Project.git
