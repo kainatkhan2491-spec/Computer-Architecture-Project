@@ -5,6 +5,10 @@
 #include <fcntl.h>
 #include <assert.h>
 
+#ifndef O_BINARY
+#define O_BINARY 0
+#endif
+
 #define stat xv6_stat // avoid clash with host struct stat
 #include "kernel/types.h"
 #include "kernel/fs.h"
