@@ -126,7 +126,7 @@ main(int argc, char *argv[])
   strcpy(de.name, ".");
   iappend(rootino, &de, sizeof(de));
 
- memset(&de, 0, sizeof(de));
+  memset(&de, 0, sizeof(de));
   de.inum = xshort(rootino);
   strcpy(de.name, "..");
   iappend(rootino, &de, sizeof(de));
