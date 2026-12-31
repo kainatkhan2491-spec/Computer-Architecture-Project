@@ -151,6 +151,10 @@ UPROGS=\
 	$U/_forphan\
 	$U/_dorphan\
 	$U/_sync\
+        $U/_cpumgr\
+        $U/_cachemgr\
+        $U/_memmgr\
+        $U/_camenu\
 
 fs.img: mkfs/mkfs README $(UPROGS)
 	mkfs/mkfs fs.img README $(UPROGS)
